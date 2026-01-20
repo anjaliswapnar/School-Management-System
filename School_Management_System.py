@@ -103,7 +103,7 @@ def view_record():
 
 # Initializing the GUI window
 main = Tk()
-main.title('Sagar School Management System')
+main.title('School Management System by Anjali')
 main.geometry('1200x600')
 main.resizable(0, 0)
 
